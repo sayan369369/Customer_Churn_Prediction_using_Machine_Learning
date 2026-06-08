@@ -71,7 +71,7 @@ churn-predictor/
 
 | Property | Value |
 |----------|-------|
-| Source | IBM Telco Customer Churn (Kaggle) |
+| Source | [Telco Customer Churn (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) |
 | Records | 7,043 customers |
 | Features | 20 predictors + 1 target |
 | Target | Churn: Yes (26.5%) / No (73.5%) |
